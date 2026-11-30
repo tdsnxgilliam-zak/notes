@@ -96,16 +96,6 @@
               "icon": "calendar-with-checkmark",
               "title": "Calendar"
             }
-          },
-          {
-            "id": "f357b4b284552d7a",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
         ]
       },
@@ -120,7 +110,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-write/daily/11-09-2026/11-12-2026.md",
+                "file": "1-write/daily/11-30-2026/11-30-2026.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -139,8 +129,7 @@
               "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -160,7 +149,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1-write/daily/11-16-2026/11-20-2026.md",
+                "file": "1-write/daily/11-30-2026/11-30-2026.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,11 +192,26 @@
             }
           }
         ]
+      },
+      {
+        "id": "d2dc0ac60e0e3a02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f357b4b284552d7a",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,12 +225,12 @@
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "webpage-html-export:Export as HTML": false
+      "webpage-html-export:Export as HTML": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4c2bbe33bb5e42dc",
+  "active": "f357b4b284552d7a",
   "lastOpenFiles": [
     "1-write/daily/11-30-2026/11-30-2026.md",
     "1-write/daily/11-16-2026/11-20-2026.md",
