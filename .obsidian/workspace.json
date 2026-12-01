@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-write/daily/11-30-2026/12-01-2026.md",
+                "file": "1-write/CSET/v3/reseller-search-spec.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12-01-2026"
+              "title": "reseller-search-spec"
             }
           }
         ]
@@ -130,7 +130,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-write/daily/11-30-2026/11-30-2026.md",
+                "file": "1-write/CSET/v3/reseller-search-spec.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -153,8 +153,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 334,
-    "collapsed": true
+    "width": 334
   },
   "right": {
     "id": "b976ac93fcbecb71",
@@ -254,8 +253,10 @@
   },
   "active": "4c2bbe33bb5e42dc",
   "lastOpenFiles": [
-    "1-write/daily/11-30-2026/11-30-2026.md",
     "1-write/daily/11-30-2026/12-01-2026.md",
+    "1-write/CSET/v3/reseller-search-spec.md",
+    "1-write/CSET/v3",
+    "1-write/daily/11-30-2026/11-30-2026.md",
     "1-write/CSET/v2/updates/hotfixes/dump.md",
     "1-write/daily/11-16-2026/11-20-2026.md",
     "1-write/daily/11-30-2026",
@@ -292,14 +293,12 @@
     "1-write/CSET/v2/other-docs/reseller-n-contact.md",
     "1-write/daily/11-09-2026/11-12-2026.md",
     "3-share/cset/Self-Testing Doc.pdf",
-    "1-write/CSET/v2/updates/hotfixes",
     "1-write/CSET/v2/updates/db-planning/001-database-spec-visualization.md",
     "1-write/daily/11-09-2026/11-13-2026.md",
     "1-write/fde/operating_model/001-intake-operating-model-notes 2026-11-11 14.24.21.excalidraw.md",
     "1-write/CSET/v2/updates/db-planning/001-database-spec-visualization 2026-11-12 14.55.24.excalidraw.md",
     "1-write/CSET/v2/data-planning/002-update-agent-search-data.md",
     "1-write/daily/11-09-2026/11-10-2026.md",
-    "1-write/daily/11-09-2026/11-11-2026.md",
     "Boost Report.canvas",
     "Untitled.canvas",
     "school-26-s1/db/Untitled.canvas"
