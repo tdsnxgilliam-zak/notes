@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-write/daily/12-07-2026/12-07-2026.md",
+                "file": "1-write/daily/12-07-2026/12-09-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12-07-2026"
+              "title": "12-09-2026"
             }
           }
         ]
@@ -110,7 +110,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-write/daily/12-07-2026/12-07-2026.md",
+                "file": "1-write/daily/12-07-2026/12-09-2026.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,8 +233,9 @@
   },
   "active": "f30783c924583900",
   "lastOpenFiles": [
-    "1-write/daily/11-30-2026/12-04-2026.md",
     "1-write/daily/12-07-2026/12-07-2026.md",
+    "1-write/daily/12-07-2026/12-09-2026.md",
+    "1-write/daily/11-30-2026/12-04-2026.md",
     "1-write/daily/12-07-2026",
     "1-write/daily/11-30-2026/12-03-2026.md",
     "1-write/daily/11-09-2026/11-10-2026.md",
@@ -278,7 +279,6 @@
     "1-write/CSET/v2/updates/hotfixes/Screenshot 2026-11-19 at 12.45.48 PM.png",
     "1-write/daily/11-16-2026/11-17-2026.md",
     "1-write/CSET/v2/other-docs/reseller-n-contact.md",
-    "1-write/daily/11-09-2026/11-12-2026.md",
     "Boost Report.canvas",
     "Untitled.canvas",
     "school-26-s1/db/Untitled.canvas"
